@@ -216,6 +216,7 @@ func (s *Setup) home(ctx context.Context, a *Account) error {
 		s.try("first files", s.must(ctx, Command{As: a, Args: []string{"/usr/bin/cp", "--recursive", "--no-dereference", "/etc/skel/.", name}}))
 	}
 	s.try("look", s.look(a, next))
+	s.try("style", s.style(a, next))
 	s.Sync()
 	s.before()
 	return os.Rename(next, dir)

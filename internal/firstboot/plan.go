@@ -35,7 +35,8 @@ type Plan struct {
 	Timezone string   `json:"timezone"`
 	Keyboard Keyboard `json:"keyboard"`
 	User     User     `json:"user"`
-	Look     string   `json:"look,omitempty"` // auto, night, day
+	Look     string   `json:"look,omitempty"`  // auto, night, day
+	Style    string   `json:"style,omitempty"` // tan, ada, pano
 	Hostname string   `json:"hostname"`
 	Apps     []string `json:"apps"`
 	// Memo is handed to the setup of the assistant as it is.
@@ -144,6 +145,10 @@ func (p *Plan) mend(root string) []string {
 		p.Look = night
 	}
 	replace("look", p.Look == night || p.Look == day || p.Look == auto, func() { p.Look = night })
+	if p.Style == "" { // from a medium that did not ask yet
+		p.Style = tan
+	}
+	replace("style", p.Style == tan || p.Style == ada || p.Style == pano, func() { p.Style = tan })
 	pic := &p.User.Picture
 	replace("user.picture", len(*pic) <= 64 && only(*pic, "abcdefghijklmnopqrstuvwxyz0123456789_-"), func() { *pic = "" })
 	replace("hostname", hostname(p.Hostname), func() { p.Hostname = "hale" })

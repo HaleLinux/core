@@ -96,6 +96,7 @@ func (s *Setup) Do(ctx context.Context) error {
 	s.say(ctx, saySettings)
 	s.settings(ctx)
 	s.try("picture", s.picture())
+	s.design(ctx, who)
 	s.login()
 	if len(p.Memo) > 0 {
 		s.say(ctx, sayMemo)

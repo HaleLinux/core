@@ -66,7 +66,7 @@ func newPC(t *testing.T, plan string) *pc {
 		"etc/shadow": "root:*::0:99999:7:::\n", "etc/group": "root:x:0:\nwheel:x:10:\n", "etc/gshadow": "root:*::\nwheel:::\n",
 		"etc/subuid": "", "etc/subgid": "", "etc/skel/.bashrc": "# hi\n",
 		"etc/greetd/config.toml": "[terminal]\nvt = 1\n\n[default_session]\ncommand = \"/usr/libexec/hale/hale-greeter\"\nuser = \"greetd\"\n",
-		"usr/bin/fish":           "", "usr/lib/memo/setup": "", "usr/lib/locale/tr_TR.utf8/LC_TIME": "", "usr/lib/locale/en_US.utf8/LC_TIME": "", "usr/lib/locale/de_DE.utf8/LC_TIME": "",
+		"usr/bin/fish":           "", "usr/lib/memo/setup": "", "usr/bin/hale-design": "", "usr/lib/locale/tr_TR.utf8/LC_TIME": "", "usr/lib/locale/en_US.utf8/LC_TIME": "", "usr/lib/locale/de_DE.utf8/LC_TIME": "",
 		"usr/share/zoneinfo/Europe/Istanbul": "TZif", "usr/share/zoneinfo/zone1970.tab": "# comment\nTR\t+4101+02858\tEurope/Istanbul\nUS\t+404251-0740023\tAmerica/New_York\tEastern\n",
 		"usr/share/xkeyboard-config-2/symbols/tr": "xkb_symbols \"basic\" {\nxkb_symbols \"f\" {\n", "usr/share/xkeyboard-config-2/symbols/us": "xkb_symbols \"basic\" {\n",
 		"usr/lib/kbd/keymaps/xkb/tr.map.gz": "", "usr/lib/kbd/keymaps/xkb/tr-f.map.gz": "", "usr/lib/kbd/keymaps/xkb/us.map.gz": "",

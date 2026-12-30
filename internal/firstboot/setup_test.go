@@ -49,6 +49,7 @@ func TestFirstStart(t *testing.T) {
 		"chpasswd --encrypted",
 		"systemctl set-environment LANG=tr_TR.UTF-8",
 		"deniz$ setup ",
+		"deniz$ hale-design refresh",
 		"plymouth display-message --text=Hesabın oluşturuluyor",
 		"plymouth hide-message --text=Dosyalar düzenleniyor",
 	} {

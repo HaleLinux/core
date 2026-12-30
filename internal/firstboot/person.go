@@ -2,6 +2,7 @@ package firstboot
 
 import (
 	"bytes"
+	"context"
 	"errors"
 	"fmt"
 	"image/png"
@@ -10,6 +11,7 @@ import (
 	"path/filepath"
 	"strings"
 	"syscall"
+	"time"
 )
 
 // What the person chose for the desktop.
@@ -17,6 +19,13 @@ const (
 	night = "night"
 	day   = "day"
 	auto  = "auto"
+)
+
+// The desktops of Hale.
+const (
+	tan  = "tan"
+	ada  = "ada"
+	pano = "pano"
 )
 
 // looks are the packages with the two looks of Hale.
@@ -32,6 +41,27 @@ func (s *Setup) look(a *Account, home string) error {
 		content = "\n[KDE]\nAutomaticLookAndFeel=false\nLookAndFeelPackage=" + name + "\n"
 	}
 	dir := filepath.Join(home, ".config")
+	if err := s.folder(a, dir); err != nil {
+		return err
+	}
+	// The first files may have settings already. In a file of KDE a group can come
+	// twice, and what is written later counts.
+	return s.give(a, filepath.Join(dir, "kdeglobals"), content, os.O_APPEND)
+}
+
+// style makes the desktop that was chosen the first design of the person, in a home
+// folder that has no name yet.
+func (s *Setup) style(a *Account, home string) error {
+	config := filepath.Join(home, ".config")
+	dir := filepath.Join(config, "hale")
+	if err := errors.Join(s.folder(a, config), s.folder(a, dir)); err != nil {
+		return err
+	}
+	return s.give(a, filepath.Join(dir, "design.json"), `{"version": 1, "style": "`+s.plan.Style+`"}`+"\n", os.O_TRUNC)
+}
+
+// folder makes a folder of the person, or takes the one that the first files brought.
+func (s *Setup) folder(a *Account, dir string) error {
 	s.before()
 	if err := os.Mkdir(dir, 0o700); err != nil && !os.IsExist(err) {
 		return err
@@ -39,14 +69,30 @@ func (s *Setup) look(a *Account, home string) error {
 	if info, err := os.Lstat(dir); err != nil || !info.IsDir() {
 		return errors.Join(err, errors.New("the folder for settings is not a folder"))
 	}
-	// The first files may have settings already. In a file of KDE a group can come
-	// twice, and what is written later counts.
-	f, err := os.OpenFile(filepath.Join(dir, "kdeglobals"), os.O_APPEND|os.O_CREATE|os.O_WRONLY|syscall.O_NOFOLLOW, 0o600)
+	return os.Lchown(dir, int(a.UID), int(a.GID))
+}
+
+// give writes a file of the person.
+func (s *Setup) give(a *Account, name, content string, how int) error {
+	s.before()
+	f, err := os.OpenFile(name, how|os.O_CREATE|os.O_WRONLY|syscall.O_NOFOLLOW, 0o600)
 	if err != nil {
 		return err
 	}
 	_, err = f.WriteString(content)
-	return errors.Join(err, f.Chown(int(a.UID), int(a.GID)), f.Close(), os.Lchown(dir, int(a.UID), int(a.GID)))
+	return errors.Join(err, f.Chown(int(a.UID), int(a.GID)), f.Close())
+}
+
+// design turns the chosen desktop into the settings of the person, with their rights,
+// so that the first picture has it. What needs a running desktop, and everything that
+// does not work here, is done at the login.
+func (s *Setup) design(ctx context.Context, who *Account) {
+	const program = "/usr/bin/hale-design"
+	if !isFile(s.path(program)) {
+		s.Log.Warn("the program for the design is not installed")
+		return
+	}
+	s.try("design", s.must(ctx, Command{Args: []string{program, "refresh"}, As: who, Limit: time.Minute}))
 }
 
 const (

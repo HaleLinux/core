@@ -2,6 +2,7 @@ package firstboot
 
 import (
 	"bytes"
+	"errors"
 	"image"
 	"image/png"
 	"os"
@@ -102,5 +103,40 @@ func TestPicture(t *testing.T) {
 		if c.get(icon) != "" || c.get(entry) != "" {
 			t.Errorf("%s: %q", name, c.get(entry))
 		}
+	}
+}
+
+// The desktop that was chosen is the first design of the person, and is made with
+// their rights before they see anything.
+func TestStyle(t *testing.T) {
+	const file = "var/home/deniz/.config/hale/design.json"
+	for style, want := range map[string]string{"": tan, `"style":"tan",`: tan, `"style":"ada",`: ada, `"style":"pano",`: pano, `"style":"line",`: tan, `"style":"../x\"",`: tan} {
+		c := newPC(t, with(style, ""))
+		c.put("etc/skel/.config/hale/design.json", `{"version": 1, "style": "tan", "name": "much longer than what comes"}`)
+		if err, _ := c.start(); err != nil {
+			t.Fatal(err)
+		}
+		if got := c.get(file); got != `{"version": 1, "style": "`+want+`"}`+"\n" {
+			t.Errorf("%s %q, want %q", style, got, want)
+		}
+	}
+}
+
+// A desktop that cannot be made now is made at the login. It keeps nobody away.
+func TestStyleThatFails(t *testing.T) {
+	c := newPC(t, with(`"style":"ada",`, ""))
+	c.fail["hale-design"] = errors.New("exit status 1")
+	if err, _ := c.start(); err != nil || c.get(File) != "" {
+		t.Error("the first start did not end", err)
+	}
+	if !strings.Contains(c.log.String(), "setting=design") {
+		t.Errorf("nobody can find out: %s", c.log.String())
+	}
+	c = newPC(t, plan)
+	if err := os.Remove(c.file("usr/bin/hale-design")); err != nil {
+		t.Fatal(err)
+	}
+	if err, _ := c.start(); err != nil || strings.Contains(strings.Join(c.commands, "\n"), "hale-design") {
+		t.Errorf("%v, %q", err, c.commands)
 	}
 }
