@@ -38,6 +38,7 @@ type rig struct {
 	windows  []string // chat and token of each time the window was opened
 	center   []string // page and token of each time Hale Center was opened, or "restart"
 	restart  error    // what a restart ends with
+	themes   *themes
 	status   func() (Model, error)
 	settings string
 	out      Listener     // instead of desk
@@ -54,7 +55,7 @@ const deniz = 1000
 func setUp(t *testing.T, before ...func(*rig)) *rig {
 	t.Helper()
 	dir := t.TempDir()
-	r := &rig{t: t, home: dir, haled: &haled{}, desk: &desk{}, board: &board{messages: map[uint32]notify.Message{}, chosen: map[uint32]func(string, string){}},
+	r := &rig{t: t, home: dir, haled: &haled{}, desk: &desk{}, themes: &themes{}, board: &board{messages: map[uint32]notify.Message{}, chosen: map[uint32]func(string, string){}},
 		memo: memotest.NewMemo(t, filepath.Join(dir, "run", "memo", "address")), settings: filepath.Join(dir, ".memo", "config", "config.yaml"),
 		status: func() (Model, error) {
 			return Model{Configured: true, Kind: "key", Name: "Google Gemini, gemini-3.8-flash"}, nil
@@ -84,7 +85,7 @@ func setUp(t *testing.T, before ...func(*rig)) *rig {
 		r.booted = func() time.Time { return time.Now().Add(-2 * time.Hour) }
 	}
 	r.Live = NewLive(ctx, Parts{
-		Lang: orElse(r.lang, "tr"), UID: deniz, Log: slog.New(slog.NewTextHandler(&locked{b: &out}, nil)), Now: r.clock, Out: r.out, System: r.system, Notices: r.board, Diary: diary,
+		Lang: orElse(r.lang, "tr"), UID: deniz, Log: slog.New(slog.NewTextHandler(&locked{b: &out}, nil)), Now: r.clock, Out: r.out, System: r.system, Notices: r.board, News: r.themes, Diary: diary,
 		State: filepath.Join(dir, "state"), Booted: r.booted, Copies: filepath.Join(dir, "pictures"), Design: filepath.Join(dir, "config", "hale", "look.json"),
 		Pace: Pace{FailureShows: 400 * time.Millisecond, NotSeen: 60 * time.Millisecond, SameTopic: Normal.SameTopic, Aftermath: 20 * time.Millisecond, Settled: 10 * time.Millisecond, AfterLogin: time.Millisecond, News: time.Millisecond},
 		Looks: &Looks{Files: []string{filepath.Join(dir, "kdeglobals")}, Names: names, Now: time.Now, Run: func(_ context.Context, name string, args ...string) error {

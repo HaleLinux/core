@@ -34,6 +34,12 @@ type Notices interface {
 	Close(ctx context.Context, id uint32) error
 }
 
+// News knows which desktops of Hale a person has not heard of yet.
+type News interface {
+	Themes(ctx context.Context) ([]string, error) // none is no error
+	Seen(ctx context.Context) error
+}
+
 // Parts are what a Live is made of.
 type Parts struct {
 	Lang    string
@@ -46,6 +52,7 @@ type Parts struct {
 	Copies  string // a folder in memory for the pictures of chats
 	Design  string // the file with the look that the person made
 	Notices Notices
+	News    News
 	// Center opens Hale Center on one of its pages. token lets it come to the front.
 	Center func(ctx context.Context, page, token string) error
 	// Restart restarts the computer, after a last question to the person.
@@ -127,7 +134,7 @@ func NewLive(ctx context.Context, p Parts) *Live {
 func (l *Live) Run() {
 	var all sync.WaitGroup
 	for _, part := range []func(){
-		func() { l.link.run(l.ctx) }, l.followSettings, l.followSystem, l.followUpdates, l.followLooks, l.followDesign, l.followTalks, l.followMood, l.followAssistants,
+		func() { l.link.run(l.ctx) }, l.followSettings, l.followSystem, l.followUpdates, l.tellNews, l.followLooks, l.followDesign, l.followTalks, l.followMood, l.followAssistants,
 		func() { l.announce(l.view, 0, func() { l.Out.ViewChanged(l.View()) }) },
 		// haled may report many changes within a moment.
 		func() { l.announce(l.flow, 200*time.Millisecond, l.Out.FlowChanged) },

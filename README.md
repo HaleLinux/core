@@ -5,9 +5,9 @@ The programs behind the desktop of Hale, in Go:
 * `haled`, the root service. It performs typed actions for the assistant, asks the person when an
   action touches the system, keeps a journal and can take changes back.
 * `hale-session`, one per logged-in person. It tells the desktop what the assistant is doing, has the chats
-  with it, and passes on the look that the person made.
+  with it, passes on the look that the person made, and says once when there are new themes.
 * `hale-firstboot`, once, on the first start: the person, language, keyboard, time zone, picture,
-  look, assistant.
+  look, desktop, assistant.
 * `hale`, the same things from a terminal.
 
 [CONTRACTS.md](CONTRACTS.md) describes every interface between the parts of Hale.
