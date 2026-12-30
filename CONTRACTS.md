@@ -521,6 +521,14 @@ the person chose lies over them, so `null` and `reset` lead back to the value of
 * `~/.config/halerc`, group `[Look]`, `Style=tan`, for scripts of Plasma, which cannot read JSON.
 * `kwinrc`: `[org.kde.kdecoration2] library=org.halelinux.frame` and the group `[HaleFrame]` with `Shape=tan | ada | pano` and `Radius=` in pixels. The colours of the frame are those of the colour scheme.
 
+Three more things follow from the style:
+
+* **Plasma's own surfaces** (popups of the tray, notices, tooltips) are drawn by the Plasma styles `hale-tan`, `hale-ada` and `hale-pano` (repository `theme`, `tools/style/`). `hale-design` names one in `plasmarc`, `[Theme] name=`, only where it is installed. `hale-ada` is of glass where KWin can blur, and opaque elsewhere.
+* **The panels of Plasma** come from two templates, `org.halelinux.strip.layout` and `org.halelinux.dock.layout` (repository `desktop`). There is one strip, `org.halelinux.strip`, in every style; it is moved, never replaced, so nobody loses a widget. `ada` has a second panel, `org.halelinux.dock`, that goes with the style. `hale-field` puts back what is missing and moves a strip that stands where its style does not allow it.
+* **The desktop folder** has `hale-computer.desktop` and `hale-trash.desktop` in `pano`, for people who look for them there. They go with the style; a person who deleted one does not get it again.
+
+`strip.apps` is what stands in the row of applications: the taskbar of `pano`, the dock of `ada`, the lower part of the strip of `tan`. The taskbar of `pano` shows icons without the names of the windows.
+
 **Themes and trying.** Ready designs with `"theme": true` are the desktops that Hale offers first (Tan, Ada, Pano, and `line` as “Ufuk” / “Horizon”). More commands of `hale-design`:
 
 * `try NAME` is `load NAME` that is not decided yet. A design of the person that is neither saved nor a ready one is saved before, as “Kendi tasarımım” / “My own design” (with a
