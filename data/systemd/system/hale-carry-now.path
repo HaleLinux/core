@@ -2,7 +2,7 @@
 # that does not work ends exactly like that. What matters most is written at once.
 [Unit]
 Description=See when people, passwords or the rules change
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 ConditionPathExists=/run/ostree-booted
 
 [Path]

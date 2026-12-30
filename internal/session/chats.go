@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/memo"
-	"github.com/Hale-Linux/core/internal/text"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/text"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 const (

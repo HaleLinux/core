@@ -9,10 +9,10 @@ import (
 	"io"
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
-	"github.com/Hale-Linux/core/internal/version"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
+	"github.com/HaleLinux/core/internal/version"
 )
 
 // System is haled.

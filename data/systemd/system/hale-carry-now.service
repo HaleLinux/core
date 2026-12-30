@@ -1,6 +1,6 @@
 [Unit]
 Description=Take a change of people or rules into every version of the system
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 RequiresMountsFor=/sysroot /etc /var
 StartLimitIntervalSec=0
 

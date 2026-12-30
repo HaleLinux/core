@@ -12,10 +12,10 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/dbusx"
-	"github.com/Hale-Linux/core/internal/origin"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/dbusx"
+	"github.com/HaleLinux/core/internal/origin"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 //go:embed org.halelinux.Session1.xml

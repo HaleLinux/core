@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // disk plays bootc 1.17 and ostree with everything that matters when versions come
@@ -35,7 +35,7 @@ func newDisk(t *testing.T) *disk {
 }
 
 func (d *disk) image(v string) map[string]any {
-	return map[string]any{"image": map[string]any{"image": "ghcr.io/hale-linux/hale:45", "transport": "registry"}, "version": "0.2." + v,
+	return map[string]any{"image": map[string]any{"image": "ghcr.io/halelinux/hale:45", "transport": "registry"}, "version": "0.2." + v,
 		"imageDigest": "sha256:" + strings.Repeat(v, 64), "timestamp": "2026-12-0" + v + "T10:00:00Z"}
 }
 
@@ -117,7 +117,7 @@ func (d *disk) write() {
 	}
 	commit := strings.Repeat(d.last, 64)
 	const repo = "sysroot/ostree/repo/"
-	d.f.file(repo+"refs/heads/ostree/container/image/docker_3A__2F__2F_ghcr_2E_io/hale-linux/hale_3A_45", commit+"\n")
+	d.f.file(repo+"refs/heads/ostree/container/image/docker_3A__2F__2F_ghcr_2E_io/halelinux/hale_3A_45", commit+"\n")
 	object := repo + "objects/" + commit[:2] + "/" + commit[2:]
 	d.f.file(object+".commit", dict([2]string{"ostree.manifest-digest", "ostree.container.image-config"}, d.last))
 	if n := d.notes[d.last]; n != "" {

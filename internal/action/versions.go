@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/carry"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/carry"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // image is one version of the system on this computer.

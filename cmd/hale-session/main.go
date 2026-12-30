@@ -18,11 +18,11 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/notify"
-	"github.com/Hale-Linux/core/internal/session"
-	systembus "github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/notify"
+	"github.com/HaleLinux/core/internal/session"
+	systembus "github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 func main() {

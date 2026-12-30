@@ -1,6 +1,6 @@
 [Unit]
 Description=Finish the installation of Hale
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 ConditionPathExists=/etc/hale/firstboot.json
 RequiresMountsFor=/var/lib /var/home
 After=systemd-sysusers.service systemd-tmpfiles-setup.service plymouth-start.service

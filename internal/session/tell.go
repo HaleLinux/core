@@ -5,10 +5,10 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/notify"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/notify"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // Messages appear only when nobody looks at the desktop's own view of the matter:

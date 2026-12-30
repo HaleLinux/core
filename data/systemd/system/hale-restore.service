@@ -1,6 +1,6 @@
 [Unit]
 Description=Bring a home folder back to a restore point
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 ConditionPathExists=/var/lib/hale/restore.json
 # Never under somebody who is logged in: then it waits for the next start.
 ConditionPathExistsGlob=!/run/user/*

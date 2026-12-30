@@ -1,7 +1,7 @@
 // Package memotest has everything the assistant can ask of haled, for tests.
 package memotest
 
-import "github.com/Hale-Linux/core/internal/api"
+import "github.com/HaleLinux/core/internal/api"
 
 // PointID is the id of a restore point that does not have to exist.
 const PointID = "01KCXNYEZ0000000000000000A"

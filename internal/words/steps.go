@@ -6,7 +6,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // What the approval screen answers to "Can it be undone?" when there is nothing to undo.

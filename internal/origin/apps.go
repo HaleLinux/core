@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/entry"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/entry"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // menu has the desktop entries that came with the system. Those of flatpaks and of

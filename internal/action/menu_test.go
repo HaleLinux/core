@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // wentBack is a computer on which the second version was not good.
@@ -247,7 +247,7 @@ func TestWhatOstreeKeeps(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	want := image{Name: "ghcr.io/hale-linux/hale:45", Version: "0.2.3", Time: "2026-12-26T01:00:00Z", Digest: "sha256:d442b68b07684673fc88038611ee40cde62dc66e542c47da52c4b2d4b24f866a"}
+	want := image{Name: "ghcr.io/halelinux/hale:45", Version: "0.2.3", Time: "2026-12-26T01:00:00Z", Digest: "sha256:d442b68b07684673fc88038611ee40cde62dc66e542c47da52c4b2d4b24f866a"}
 	if i.Newer == nil || *i.Newer != want {
 		t.Errorf("got %+v, want %+v", i.Newer, want)
 	}

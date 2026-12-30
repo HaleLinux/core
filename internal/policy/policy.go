@@ -15,8 +15,8 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/Hale-Linux/core/internal/atomicfile"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // Tier says how much an action touches.

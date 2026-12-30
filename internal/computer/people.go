@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/action"
+	"github.com/HaleLinux/core/internal/action"
 )
 
 // People reads the accounts of this computer. The files are read every time:

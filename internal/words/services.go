@@ -3,7 +3,7 @@ package words
 import (
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // services has names people use for what runs in the background.

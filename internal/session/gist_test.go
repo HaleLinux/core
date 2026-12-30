@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/memo"
 )
 
 func TestGist(t *testing.T) {

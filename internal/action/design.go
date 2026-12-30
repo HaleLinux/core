@@ -12,9 +12,9 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // The design of a person (CONTRACTS.md, section 8). hale-design knows what can be

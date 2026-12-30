@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/worldtest"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/worldtest"
 )
 
 // The server has another version by the time the approved one is downloaded:

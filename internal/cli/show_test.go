@@ -3,7 +3,7 @@ package cli
 import (
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 func TestWho(t *testing.T) {

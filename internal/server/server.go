@@ -6,9 +6,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/mood"
-	"github.com/Hale-Linux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/mood"
+	"github.com/HaleLinux/core/internal/policy"
 )
 
 const (

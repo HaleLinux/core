@@ -5,8 +5,8 @@ import (
 	"math"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // followImage makes words and numbers out of what bootc writes while it gets a new

@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/memotest"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 // notMemo has what people can ask for and the assistant has no tool for.

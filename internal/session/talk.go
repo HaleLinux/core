@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/atomicfile"
-	"github.com/Hale-Linux/core/internal/memo"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // talk is the chat of the last request. It outlives the service, so that one can

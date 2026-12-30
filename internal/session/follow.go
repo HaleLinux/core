@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/watch"
+	"github.com/HaleLinux/core/internal/watch"
 )
 
 // follow calls changed after one of some files has changed and a moment of quiet.

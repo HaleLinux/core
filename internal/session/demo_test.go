@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // The shipped scenario has chats to change between, and a question goes into the

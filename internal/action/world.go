@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/policy"
 )
 
 // World is the computer as actions see it. Tests put something else in its place.

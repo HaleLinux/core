@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/memotest"
 )
 
 const picture = "\x89PNG\r\n\x1a\n and so on"

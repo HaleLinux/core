@@ -7,11 +7,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/memotest"
-	"github.com/Hale-Linux/core/internal/notify"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/notify"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 const command = `{"command":"rm -r ~/İndirilenler/eski"}`

@@ -1,6 +1,6 @@
 # Contracts between the parts of Hale
 
-Every repository of Hale-Linux builds and tests on its own. What they agree on is written here and
+Every repository of HaleLinux builds and tests on its own. What they agree on is written here and
 nowhere else. Change this file first, then the code.
 
 ## 1. Names and places
@@ -386,7 +386,7 @@ somebody has seen it: a click on it opens the page *Updates*, its button restart
  "hostname": "hale", "apps": ["org.mozilla.firefox"],
  "memo": {"mode": "free | key | subscription | local | agents | later", "provider": "", "api_key": "", "model": "",
           "service": "", "agents": [], "state": {}},
- "image": {"source": "docker://ghcr.io/hale-linux/hale:45", "target": "ghcr.io/hale-linux/hale:45", "insecure": false}}
+ "image": {"source": "docker://ghcr.io/halelinux/hale:45", "target": "ghcr.io/halelinux/hale:45", "insecure": false}}
 ```
 
 `picture` is the name of one of the pictures in `/usr/share/hale/avatars/NAME.png` (512x512, part of `brand`; `index.json` there has their

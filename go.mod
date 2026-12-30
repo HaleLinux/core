@@ -1,4 +1,4 @@
-module github.com/Hale-Linux/core
+module github.com/HaleLinux/core
 
 go 1.27
 

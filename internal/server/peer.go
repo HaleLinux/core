@@ -7,10 +7,10 @@ import (
 	"net"
 	"syscall"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/origin"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/origin"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // peer returns who is at the other end of a socket, as the kernel knows it.

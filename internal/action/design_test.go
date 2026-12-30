@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // broken is a hale-design that falls over.

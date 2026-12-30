@@ -5,7 +5,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/system"
+	"github.com/HaleLinux/core/internal/system"
 )
 
 // followMood tells haled how the desktop looks, for the screens before it: whoever

@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/policy"
 )
 
 // fake is a small computer that only exists in memory and in a temporary folder.
@@ -183,7 +183,7 @@ func bootcJSON(state string) string {
 			return "null"
 		}
 		v, loaded := strings.CutSuffix(v, "-")
-		return fmt.Sprintf(`{"cachedUpdate":%%s,"downloadOnly":%t,"image":{"architecture":"amd64","image":{"image":"ghcr.io/hale-linux/hale:45","transport":"registry"},"imageDigest":"sha256:%s","timestamp":"2026-12-0%sT10:00:00Z","version":"45.%s"},"incompatible":false,"ostree":{"checksum":"%s","deploySerial":0,"stateroot":"default"},"pinned":false}`,
+		return fmt.Sprintf(`{"cachedUpdate":%%s,"downloadOnly":%t,"image":{"architecture":"amd64","image":{"image":"ghcr.io/halelinux/hale:45","transport":"registry"},"imageDigest":"sha256:%s","timestamp":"2026-12-0%sT10:00:00Z","version":"45.%s"},"incompatible":false,"ostree":{"checksum":"%s","deploySerial":0,"stateroot":"default"},"pinned":false}`,
 			loaded, strings.Repeat(v, 64), v, v, strings.Repeat(v, 8))
 	}
 	// booted/staged/rollback/cached, with ! when the rollback is queued, and with -

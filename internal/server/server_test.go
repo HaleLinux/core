@@ -17,11 +17,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/worldtest"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/worldtest"
 )
 
 // rig is haled on a computer that does not exist, reached through real sockets.

@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 const toolGraphics = "sys_gpu_model_orchestrator"

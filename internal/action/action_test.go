@@ -10,10 +10,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/memotest"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 type args = map[string]string

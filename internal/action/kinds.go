@@ -3,9 +3,9 @@ package action
 import (
 	"slices"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // kind is a group of actions a person thinks of as one thing.

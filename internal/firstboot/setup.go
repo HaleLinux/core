@@ -11,11 +11,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/atomicfile"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // AppsFile lists the applications that are installed later, in the background.

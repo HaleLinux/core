@@ -10,11 +10,11 @@ import (
 	"slices"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/action"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // ask puts a job in front of the person and waits. It returns true when the job

@@ -13,10 +13,10 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/memo"
-	"github.com/Hale-Linux/core/internal/sd"
-	"github.com/Hale-Linux/core/internal/watch"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/sd"
+	"github.com/HaleLinux/core/internal/watch"
 )
 
 // Place is where the assistant lives on this computer, and how to get it going.

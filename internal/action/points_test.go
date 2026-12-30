@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/restore"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/restore"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 func TestRestoreOrder(t *testing.T) {

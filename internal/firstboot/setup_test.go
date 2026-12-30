@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/journal"
 )
 
 func TestFirstStart(t *testing.T) {

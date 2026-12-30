@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/atomicfile"
 )
 
 type list struct {

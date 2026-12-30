@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // see follows what an answer began until it is over.

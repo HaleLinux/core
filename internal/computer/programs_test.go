@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
+	"github.com/HaleLinux/core/internal/action"
 )
 
 func write(t *testing.T, name, content string, mode os.FileMode) string {

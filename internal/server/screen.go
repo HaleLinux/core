@@ -8,9 +8,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // screen is a connection of hale-approve, the only place where anything can be

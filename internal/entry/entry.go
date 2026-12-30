@@ -5,7 +5,7 @@ package entry
 import (
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // Entry is what matters about one.

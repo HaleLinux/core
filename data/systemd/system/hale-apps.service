@@ -1,6 +1,6 @@
 [Unit]
 Description=Install the applications that were chosen during installation
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 ConditionPathExists=/var/lib/hale/apps.json
 # Nobody waits for it: first the desktop, then the downloads.
 After=graphical.target dbus.socket

@@ -15,15 +15,15 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/bustest"
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/memotest"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/server"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/worldtest"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/bustest"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/server"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/worldtest"
 )
 
 // realRig is a session with the real Memo and the real haled. Only the computer

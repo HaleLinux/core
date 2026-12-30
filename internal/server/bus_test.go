@@ -12,12 +12,12 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/bustest"
-	"github.com/Hale-Linux/core/internal/engine"
-	"github.com/Hale-Linux/core/internal/memotest"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/worldtest"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/bustest"
+	"github.com/HaleLinux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/memotest"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/worldtest"
 )
 
 // Every request the assistant can send, through the socket, once in each mode.

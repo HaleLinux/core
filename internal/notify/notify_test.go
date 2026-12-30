@@ -8,7 +8,7 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/bustest"
+	"github.com/HaleLinux/core/internal/bustest"
 )
 
 // board stands in for the desktop.

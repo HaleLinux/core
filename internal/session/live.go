@@ -7,13 +7,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/memo"
-	"github.com/Hale-Linux/core/internal/notify"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/notify"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 // System is what the session needs of haled.

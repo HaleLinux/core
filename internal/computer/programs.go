@@ -17,9 +17,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/action"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 const (

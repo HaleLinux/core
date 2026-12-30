@@ -15,7 +15,7 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/Hale-Linux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/atomicfile"
 )
 
 // Dir is where the files are, below the root. Each has the name of an account.

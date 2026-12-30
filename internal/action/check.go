@@ -10,8 +10,8 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // Checks for arguments. Every one of them returns the single way a value is

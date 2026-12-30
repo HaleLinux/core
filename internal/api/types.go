@@ -2,7 +2,7 @@
 // described for people in CONTRACTS.md, sections 3 and 4.
 package api
 
-import "github.com/Hale-Linux/core/internal/text"
+import "github.com/HaleLinux/core/internal/text"
 
 // Where the parts meet.
 const (

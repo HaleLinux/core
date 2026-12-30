@@ -9,10 +9,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/text"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/text"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 // Script is a scenario for screenshots and for working on the desktop: it needs

@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // desk pretends to be both services.

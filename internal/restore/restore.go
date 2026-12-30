@@ -13,10 +13,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/atomicfile"
-	"github.com/Hale-Linux/core/internal/journal"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // File is where an order waits for the next start.

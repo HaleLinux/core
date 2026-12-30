@@ -1,6 +1,6 @@
 [Unit]
 Description=Tells the desktop what the assistant is doing
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 PartOf=graphical-session.target
 After=graphical-session-pre.target
 

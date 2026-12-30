@@ -9,7 +9,7 @@ libexec  := $(root)/libexec/hale
 share    := $(root)/share
 programs := haled hale-session hale-firstboot
 sources  := $(shell find cmd internal -name '*.go' -o -name '*.xml')
-flags    := -s -w -X github.com/Hale-Linux/core/internal/version.Version=$(VERSION)
+flags    := -s -w -X github.com/HaleLinux/core/internal/version.Version=$(VERSION)
 
 .PHONY: build check install clean
 

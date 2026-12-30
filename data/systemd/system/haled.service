@@ -2,7 +2,7 @@
 # somebody is logged in, to know whose screen was locked, and leaves after that.
 [Unit]
 Description=Changes this computer, with your approval
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 Requires=haled.socket haled-approve.socket
 After=haled.socket haled-approve.socket dbus.socket hale-restore.service
 

@@ -2,7 +2,7 @@
 // Names of tools never reach a person.
 package words
 
-import "github.com/Hale-Linux/core/internal/text"
+import "github.com/HaleLinux/core/internal/text"
 
 // Phrase is one activity while it happens and once it is over.
 type Phrase struct {

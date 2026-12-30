@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
+	"github.com/HaleLinux/core/internal/action"
 )
 
 // loud is a program that tells how far it is, when it is asked to.

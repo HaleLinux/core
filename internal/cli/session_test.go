@@ -10,11 +10,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/bustest"
-	"github.com/Hale-Linux/core/internal/session"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/bustest"
+	"github.com/HaleLinux/core/internal/session"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // desktop is a session service that says what a test wants.

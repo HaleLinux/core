@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/journal"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/journal"
 )
 
 // These tests think like somebody who controls a program of the person, such as

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // question is what the assistant wants when it asks for permission itself, and

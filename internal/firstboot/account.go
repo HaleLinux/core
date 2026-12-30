@@ -11,7 +11,7 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/Hale-Linux/core/internal/mood"
+	"github.com/HaleLinux/core/internal/mood"
 )
 
 // Account is the person's account.

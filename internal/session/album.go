@@ -17,7 +17,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/memo"
 )
 
 const (

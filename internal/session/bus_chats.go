@@ -3,7 +3,7 @@ package session
 import (
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // The chats on the bus. They are for the person alone: what was said in one is no

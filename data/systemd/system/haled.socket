@@ -1,6 +1,6 @@
 [Unit]
 Description=Requests to change this computer
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 # The second door of the same service, what may be left to do from last time, and
 # what keeps the versions of the system alike.
 Wants=haled-approve.socket hale-restore.service hale-carry.service hale-carry-now.path

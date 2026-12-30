@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // Every sentence must exist in both languages and follow the rules of the

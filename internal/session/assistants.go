@@ -10,10 +10,10 @@ import (
 	"regexp"
 	"slices"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/atomicfile"
-	"github.com/Hale-Linux/core/internal/memo"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/atomicfile"
+	"github.com/HaleLinux/core/internal/memo"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // circle is who can answer: Memo, and the others that it runs. It outlives the

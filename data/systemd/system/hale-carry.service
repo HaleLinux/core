@@ -4,7 +4,7 @@
 # boot menu finds everything as it is now.
 [Unit]
 Description=Keep people and settings the same in every version of the system
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 DefaultDependencies=no
 ConditionPathExists=/run/ostree-booted
 RequiresMountsFor=/sysroot /etc /var

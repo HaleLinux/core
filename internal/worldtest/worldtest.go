@@ -14,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/action"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/policy"
 )
 
 // People of this computer.
@@ -167,7 +167,7 @@ func (c *Computer) bootc(ctx context.Context, p action.Program) (string, error) 
 				return nil
 			}
 			last := version[len(version)-1:]
-			return map[string]any{"image": map[string]any{"image": "ghcr.io/hale-linux/hale:45"}, "version": version, "imageDigest": "sha256:" + strings.Repeat(last, 64),
+			return map[string]any{"image": map[string]any{"image": "ghcr.io/halelinux/hale:45"}, "version": version, "imageDigest": "sha256:" + strings.Repeat(last, 64),
 				"timestamp": "2026-12-0" + last + "T10:00:00Z"}
 		}
 		status := map[string]any{"booted": map[string]any{"image": image(runs), "cachedUpdate": image(newer)}, "rollbackQueued": back}

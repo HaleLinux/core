@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 const (

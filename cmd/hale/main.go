@@ -11,11 +11,11 @@ import (
 	"github.com/godbus/dbus/v5"
 	"golang.org/x/sys/unix"
 
-	"github.com/Hale-Linux/core/internal/cli"
-	"github.com/Hale-Linux/core/internal/moment"
-	"github.com/Hale-Linux/core/internal/policy"
-	"github.com/Hale-Linux/core/internal/system"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/cli"
+	"github.com/HaleLinux/core/internal/moment"
+	"github.com/HaleLinux/core/internal/policy"
+	"github.com/HaleLinux/core/internal/system"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 func main() {

@@ -1,6 +1,6 @@
 [Unit]
 Description=Answers from the approval screen
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 PartOf=haled.socket
 
 [Socket]

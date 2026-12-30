@@ -1,6 +1,6 @@
 [Unit]
 Description=Prepare a new version of the system
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 After=dbus.socket
 
 [Service]

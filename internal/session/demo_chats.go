@@ -6,10 +6,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/text"
-	"github.com/Hale-Linux/core/internal/words"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/text"
+	"github.com/HaleLinux/core/internal/words"
 )
 
 // ScriptChat is a chat that is there from the beginning.

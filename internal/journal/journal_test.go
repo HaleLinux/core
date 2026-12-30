@@ -8,9 +8,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/id"
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/id"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 func all(Record) bool { return true }

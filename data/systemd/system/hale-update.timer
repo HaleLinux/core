@@ -1,6 +1,6 @@
 [Unit]
 Description=Look for a new version of the system
-Documentation=https://github.com/Hale-Linux/core
+Documentation=https://github.com/HaleLinux/core
 
 [Timer]
 OnBootSec=5min

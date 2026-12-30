@@ -8,7 +8,7 @@ import (
 
 	"github.com/godbus/dbus/v5"
 
-	"github.com/Hale-Linux/core/internal/action"
+	"github.com/HaleLinux/core/internal/action"
 )
 
 const (

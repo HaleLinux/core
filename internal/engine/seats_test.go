@@ -3,7 +3,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/Hale-Linux/core/internal/api"
+	"github.com/HaleLinux/core/internal/api"
 )
 
 // lists waits until the approval screen has what it should have.

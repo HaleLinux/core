@@ -16,7 +16,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Hale-Linux/core/internal/text"
+	"github.com/HaleLinux/core/internal/text"
 )
 
 // File is what the installer leaves behind, below the root of the file system.

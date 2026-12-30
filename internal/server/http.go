@@ -9,9 +9,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Hale-Linux/core/internal/action"
-	"github.com/Hale-Linux/core/internal/api"
-	"github.com/Hale-Linux/core/internal/engine"
+	"github.com/HaleLinux/core/internal/action"
+	"github.com/HaleLinux/core/internal/api"
+	"github.com/HaleLinux/core/internal/engine"
 )
 
 const maxBody = 64 << 10

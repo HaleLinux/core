@@ -1,6 +1,6 @@
 package words
 
-import "github.com/Hale-Linux/core/internal/text"
+import "github.com/HaleLinux/core/internal/text"
 
 // effects says what a person notices when a service is started, stopped or
 // restarted. Only what is worth saying is here.
