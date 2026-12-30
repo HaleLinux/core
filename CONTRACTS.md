@@ -382,7 +382,7 @@ somebody has seen it: a click on it opens the page *Updates*, its button restart
  "keyboard": {"layout": "tr", "variant": ""},
  "disk": {"mode": "erase | alongside", "path": "/dev/vda", "start": 0, "size": 0, "encrypt": false, "passphrase": ""},
  "user": {"name": "deniz", "full_name": "Deniz Kaya", "password": "…", "autologin": false, "picture": "tutulma"},
- "look": "auto | night | day",
+ "look": "auto | night | day", "style": "tan | ada | pano",
  "hostname": "hale", "apps": ["org.mozilla.firefox"],
  "memo": {"mode": "free | key | subscription | local | agents | later", "provider": "", "api_key": "", "model": "",
           "service": "", "agents": [], "state": {}},
@@ -391,7 +391,7 @@ somebody has seen it: a click on it opens the page *Updates*, its button restart
 
 `picture` is the name of one of the pictures in `/usr/share/hale/avatars/NAME.png` (512x512, part of `brand`; `index.json` there has their
 order and names, `[{"name", "tr", "en"}]`) or missing; `NAME` has `a-z`, `0-9`, `-` and `_`. `look` is what the person chose or saw in the installer: whoever installs in the
-dark gets a dark desktop. Missing means `night`.
+dark gets a dark desktop. Missing means `night`. `style` is the desktop that was chosen (chapter 8); missing, as from an older medium, or unknown means `tan`.
 
 `memo` goes to `/usr/lib/memo/setup` as it is; the choices and ids are in its `setup.json`.
 
@@ -418,6 +418,8 @@ keyboard and time zone, hands `memo` to the assistant's setup, labels what the i
   where the login screen, Plasma and the settings look for it. A picture that is missing or broken is no error: the ring stays empty.
 * `look` is written into the person's `~/.config/kdeglobals` before the home folder gets its name (`AutomaticLookAndFeel`, and `LookAndFeelPackage` for `night` and `day`), so that the
   first picture of the desktop has it already. `night` and `day` stay, only `auto` follows the clock. What `look` says is ignored when it is none of the three: then it is `night`.
+* `style` becomes the first design of the person, `~/.config/hale/design.json` with `{"version": 1, "style": "tan"}`, and `hale-design refresh` runs once as the person, so
+  that the first picture of the desktop has it. Whatever goes wrong there is no error: the login does the rest. `/etc/skel` has the same file for accounts made later.
 * `autologin` is written into the settings of `greetd` and of `plasmalogin`, whichever starts.
 * The place of the time zone goes to `/etc/hale/xdg/knighttimerc`, for the times of night and day.
 * `apps` go to `/var/lib/hale/apps.json`. `hale-apps.service` installs them when there is a network,
@@ -455,7 +457,7 @@ and go back at any time. `hale-design` (repository `design`, `/usr/bin/hale-desi
 `design.json`, every field optional; `hale-design schema` prints the whole schema with limits and is what the assistant reads:
 
 ```json
-{"version": 1, "name": "Mavi gece",
+{"version": 1, "name": "Mavi gece", "style": "line | tan | ada | pano",
  "look": "auto | night | day",
  "colors": {"night": {"ground": "#…", "sheet": "#…", "text": "#…", "accent": "#…", "ring": "#…"}, "day": {}},
  "fonts": {"text": "Inter", "heading": "…", "mono": "JetBrains Mono", "scale": 1.0},
@@ -492,6 +494,42 @@ without that haled changes nothing and answers with this rule. Single fields nee
 * haled runs `apply --dry-run` first, so mistakes come back before anybody is asked. Whatever `hale-design` prints, `notes` and `errors` included, goes to the assistant unchanged in `output`.
 * The sentence of the flow is made from the first part of each name in `changed`: "Renkler, çizgi ve terminal değişti".
 * `undo ID` brings back the state before the change `ID`. `undo` and `reset` answer like `apply`, with an `id` of their own, so that they can be taken back as well.
+
+### Styles: the desktops of Hale
+
+`style` says which desktop a design stands on. A style is an arrangement of the screen together with values for every other field: colours for night and day, fonts, wallpaper,
+icons, window frame. They are in `/usr/share/hale/styles/NAME.json` (repository `design`, `styles/`), `{"title", "about", "design"}` with the same fields as `design.json`. What
+the person chose lies over them, so `null` and `reset` lead back to the value of the style, and a better value in a newer Hale reaches everybody who did not touch that field.
+
+| | `line` | `tan` | `ada` | `pano` |
+|---|---|---|---|---|
+| for whom | everybody who had Hale before 1.0; also what is meant when `style` is missing | the default of a new installation | who comes from a Mac | who comes from Windows |
+| strip | bottom, 56 | left edge, 244 wide, on screens narrower than 1400 only 76 | top, 40 | bottom, 52 |
+| more | | the day as a ring on the wallpaper | dock at the bottom, island in the middle of the strip | start button and menu, names of windows, icons on the desktop |
+| frame, radius | Breeze, 5 | `tan`, 22 | `ada`, 24 | `pano`, 11 |
+| buttons | right | right | left | right |
+| icons | `Hale` | `Hale-tan` | `Hale-ada` | `Hale-pano` |
+
+* A style never changes by itself: not with an update and not with `reset`, which takes back what the person changed and leaves the style. Only `apply` and `load` with another one do it.
+* The protected parts below are in every style, under the same names and keys. The approval screen, the lock and the login have no style.
+* `strip.position` can be `bottom` or `top` in `line` and `pano`, `left` or `right` in `tan`, and is `top` in `ada`. Another value counts as not said. `strip.width` and `strip.floating` count in `line` only.
+* An unknown style in a file counts as `line`; `apply` refuses it.
+
+`hale-design` tells everybody about it at three places. None of them is written while a design has no style:
+
+* `look.json` has `"style"`, and `"windows": {"radius": 22, "buttons": "right", "frame": "tan"}`. It is there in every `look.json`; `line` for old designs.
+* `~/.config/halerc`, group `[Look]`, `Style=tan`, for scripts of Plasma, which cannot read JSON.
+* `kwinrc`: `[org.kde.kdecoration2] library=org.halelinux.frame` and the group `[HaleFrame]` with `Shape=tan | ada | pano` and `Radius=` in pixels. The colours of the frame are those of the colour scheme.
+
+**Themes and trying.** Ready designs with `"theme": true` are the desktops that Hale offers first (Tan, Ada, Pano, and `line` as “Ufuk” / “Horizon”). More commands of `hale-design`:
+
+* `try NAME` is `load NAME` that is not decided yet. A design of the person that is neither saved nor a ready one is saved before, as “Kendi tasarımım” / “My own design” (with a
+  number when there is one), so nothing can be lost. The state before is kept in `~/.local/state/hale/design/trying.json` until `keep`, `back`, or any other change, which counts as `keep`.
+  `back` brings back the whole state before the first `try`, however many were tried since.
+* `forget NAME` deletes a saved design, `rename NAME NEW` gives it another name. Both refuse the ready ones.
+* `show` has `"trying": {"name", "title": {tr,en}, "from": {"name", "title"}}` while something is tried, and `"style"`. Entries of `list` have `"style"` and `"kind": "own | theme | colors"`.
+* `news` prints the themes this person has not been told of, `{"ok": true, "themes": [{"name", "title"}]}`, and `news seen` marks them as told. A new person has been told of everything.
+  At login `hale-session` asks once and shows one notification, “Yeni temalar geldi” / “New themes are here”; its button opens `hale-center look`. It comes once for each theme and never opens anything by itself.
 
 ## 9. The side panel
 
