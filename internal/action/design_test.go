@@ -93,6 +93,8 @@ func TestPartsOf(t *testing.T) {
 		"":                               {"", ""},
 		"name version nonsense.x":        {"", ""},
 		"icons":                          {"Simgeler", "Icons"},
+		"style":                          {"Masaüstü", "The desktop"},
+		"colors.night.accent style":      {"Renkler ve masaüstü", "Colours and the desktop"},
 		"cursor.size":                    {"İmleç", "The pointer"},
 		"colors.night.accent colors.day": {"Renkler", "Colours"},
 		"colors.night strip.position terminal.size":         {"Renkler, çizgi ve terminal", "Colours, the strip and the terminal"},

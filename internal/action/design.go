@@ -41,6 +41,7 @@ var designTitles = Titles{text.New("Masaüstünün tasarımı değişecek", "The
 
 // designParts are the fields of a design in the words of a person.
 var designParts = map[string]text.T{
+	"style":     text.New("masaüstü", "the desktop"),
 	"look":      text.New("gece ve gündüz", "night and day"),
 	"colors":    text.New("renkler", "colours"),
 	"fonts":     text.New("yazı tipleri", "fonts"),
